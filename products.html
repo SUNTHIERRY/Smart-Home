@@ -83,6 +83,8 @@ $('#exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(collect(),null,
 $$('[data-image]').forEach(el=>el.addEventListener('click',()=>{if(!editing)return;currentImage=el;$('#imagePicker').click()}));
 $('#imagePicker').onchange=e=>{const f=e.target.files[0];if(!f||!currentImage)return;const reader=new FileReader();reader.onload=()=>{currentImage.style.backgroundImage=`url("${reader.result}")`;currentImage.querySelector('span').style.opacity='.15';toast('图片已替换，请点击保存更改')};reader.readAsDataURL(f);e.target.value=''};
 const saved=localStorage.getItem('suntechSiteData');if(saved){try{apply(JSON.parse(saved))}catch(e){}}
+// Restore the bundled Smart Control Panel image if an older browser-saved image URL is broken.
+(()=>{const el=$('[data-image="productImg1"]');if(!el)return;const expected='url("./images/smart-control-panel.jpg")';const current=el.style.backgroundImage||'';if(!current||current.includes('dummy-image6')||current.includes('eyzee.au')||current.includes('data:image')){el.style.backgroundImage=expected;try{const data=JSON.parse(localStorage.getItem('suntechSiteData')||'{}');if(data.images){delete data.images.productImg1;localStorage.setItem('suntechSiteData',JSON.stringify(data))}}catch(e){}}})();
   let preferredLang='en';try{preferredLang=localStorage.getItem('suntechLanguage')||'en'}catch(e){}setLang(preferredLang);
 $('#year').textContent=new Date().getFullYear();setLang('en');
 </script>
