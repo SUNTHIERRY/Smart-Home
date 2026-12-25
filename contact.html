@@ -79,7 +79,7 @@ $('#exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(collect(),null,
 $$('[data-image]').forEach(el=>el.addEventListener('click',()=>{if(!editing)return;currentImage=el;$('#imagePicker').click()}));
 $('#imagePicker').onchange=e=>{const f=e.target.files[0];if(!f||!currentImage)return;const reader=new FileReader();reader.onload=()=>{currentImage.style.backgroundImage=`url("${reader.result}")`;currentImage.querySelector('span').style.opacity='.15';toast(lang==='zh'?'图片已替换，请点击保存更改':'Image replaced. Click Save Changes to keep it.')};reader.readAsDataURL(f);e.target.value=''};
 const saved=localStorage.getItem('suntechSiteData');if(saved){try{apply(JSON.parse(saved))}catch(e){}}
-  try{localStorage.removeItem('suntechLanguage')}catch(e){}setLang('en');
+  let preferredLang='en';try{preferredLang=localStorage.getItem('suntechLanguage')||'en'}catch(e){}setLang(preferredLang);
 $('#year').textContent=new Date().getFullYear();
 </script>
 
