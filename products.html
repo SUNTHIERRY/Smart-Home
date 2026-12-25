@@ -70,7 +70,7 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 let lang='en',editing=false,currentImage=null;
 const defaults={};
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2300)}
-function setLang(l){lang=l==='zh'?'zh':'en';try{localStorage.setItem('suntechLanguage',lang)}catch(e){}document.documentElement.lang=lang==='zh'?'zh-CN':'en';$$('[data-en],[data-zh]').forEach(el=>{const v=el.dataset[lang];if(v!==undefined)el.innerHTML=v});$$('[data-placeholder-en],[data-placeholder-zh]').forEach(el=>{const v=el.dataset['placeholder'+(lang==='zh'?'Zh':'En')];if(v!==undefined)el.placeholder=v});const btn=$('#langBtn');if(btn){btn.textContent=lang==='zh'?'English':'中文';btn.setAttribute('aria-label',lang==='zh'?'Switch to English':'切换到中文')}}
+function setLang(l){lang=l==='zh'?'zh':'en';try{sessionStorage.setItem('suntechLanguage',lang)}catch(e){}document.documentElement.lang=lang==='zh'?'zh-CN':'en';$$('[data-en],[data-zh]').forEach(el=>{const v=el.dataset[lang];if(v!==undefined)el.innerHTML=v});$$('[data-placeholder-en],[data-placeholder-zh]').forEach(el=>{const v=el.dataset['placeholder'+(lang==='zh'?'Zh':'En')];if(v!==undefined)el.placeholder=v});const btn=$('#langBtn');if(btn){btn.textContent=lang==='zh'?'English':'中文';btn.setAttribute('aria-label',lang==='zh'?'Switch to English':'切换到中文')}}
 $('#langBtn').onclick=()=>setLang(lang==='zh'?'en':'zh');
 $('#menuBtn').onclick=()=>$('#navlinks').classList.toggle('open');
 $('#adminOpen').onclick=()=>$('#loginPanel').classList.add('show');
@@ -88,7 +88,7 @@ $('#imagePicker').onchange=e=>{const f=e.target.files[0];if(!f||!currentImage)re
 const saved=localStorage.getItem('suntechSiteData');if(saved){try{apply(JSON.parse(saved))}catch(e){}}
 // Restore the bundled Smart Home image if an older browser-saved image URL is broken.
 (()=>{const el=$('[data-image="productImg1"]');if(!el)return;const expected='url("https://images.pexels.com/photos/16423104/pexels-photo-16423104/free-photo-of-smart-home-control.jpeg?auto=compress&dpr=1&h=750&w=1260")';el.style.setProperty('background-image',expected,'important');el.style.backgroundSize='cover';el.style.backgroundPosition='center';try{const data=JSON.parse(localStorage.getItem('suntechSiteData')||'{}');if(data.images){delete data.images.productImg1;localStorage.setItem('suntechSiteData',JSON.stringify(data))}}catch(e){}})();
-  let preferredLang='en';try{preferredLang=localStorage.getItem('suntechLanguage')||'en'}catch(e){}setLang(preferredLang);
+  try{const nav=performance.getEntriesByType('navigation')[0];if(nav&&nav.type==='reload')sessionStorage.removeItem('suntechLanguage')}catch(e){}let preferredLang='en';try{preferredLang=sessionStorage.getItem('suntechLanguage')||'en'}catch(e){}setLang(preferredLang);
 $('#year').textContent=new Date().getFullYear();setLang('en');
 // Keep renamed product titles in sync, even when older browser-saved admin text exists.
 (()=>{const first=$(`[data-edit="prod1Name"]`);if(first){first.dataset.en="Smart Home";first.dataset.zh="智能家居";first.textContent=lang==="zh"?"智能家居":"Smart Home";}const second=$(`[data-edit="prod2Name"]`);if(second){second.dataset.en="Smart Lock";second.dataset.zh="智能门锁";second.textContent=lang==="zh"?"智能门锁":"Smart Lock";}})();;
