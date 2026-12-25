@@ -26,6 +26,23 @@
 .spec-list{padding-left:18px;color:#607b92;line-height:2}.feature-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
 .feature-box{padding:26px;border:1px solid #dfedf7;border-radius:16px;background:#fff}.feature-box h3{color:#17466c;margin:0 0 10px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}.contact-form{display:grid;gap:12px}.contact-form input,.contact-form textarea{width:100%;border:1px solid #d7e7f3;border-radius:10px;padding:13px;font:inherit}.contact-form textarea{min-height:130px}.placeholder-note{font-size:12px;color:#8aa0b3;margin-top:8px}
 @media(max-width:760px){.template-grid{grid-template-columns:1fr}.feature-row,.contact-grid{grid-template-columns:1fr}.page-hero{padding:54px 0 42px}}
+
+/* Refined typography system for the About Us page */
+:root{--font-ui:Inter,"Aptos","Segoe UI Variable","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+html{ -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; text-rendering:optimizeLegibility}
+body{font-family:var(--font-ui);font-size:16px;letter-spacing:.012em;font-weight:400}
+.brand{font-family:var(--font-ui);font-weight:800;letter-spacing:.045em}
+.links{font-family:var(--font-ui);font-weight:600;letter-spacing:.015em}
+.hero h1,.page-hero h1{font-family:var(--font-ui);font-weight:800;letter-spacing:-.045em;line-height:1.08;text-wrap:balance}
+.hero p,.page-hero p{font-size:clamp(16px,1.25vw,18px);line-height:1.9;letter-spacing:.012em;font-weight:400}
+.sectionHead h2,.sceneCopy h2,.page-content h2,.cta h2{font-family:var(--font-ui);font-weight:750;letter-spacing:-.035em;line-height:1.2;text-wrap:balance}
+.sectionHead p,.sceneCopy p,.lead,.template-card p,.feature small,.footer p,.footer a{font-family:var(--font-ui);letter-spacing:.01em;line-height:1.9}
+.product h3,.template-card h3,.feature b,.feature-box h3{font-family:var(--font-ui);font-weight:700;letter-spacing:-.015em;line-height:1.4}
+.eyebrow,.kicker,.page-hero .eyebrow{font-weight:750;letter-spacing:.16em}
+.primary,.secondary,.lang,.adminlink,.more{font-family:var(--font-ui);font-weight:700;letter-spacing:.015em}
+.stat strong{font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+@media(max-width:650px){.hero h1,.page-hero h1{letter-spacing:-.035em}.hero p,.page-hero p{font-size:16px;line-height:1.85}.sectionHead h2,.sceneCopy h2,.page-content h2{letter-spacing:-.025em}}
+
 </style>
 </head>
 <body>
