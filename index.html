@@ -64,7 +64,7 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 let lang='en',editing=false,currentImage=null;
 const defaults={};
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2300)}
-function setLang(l){lang=l==='zh'?'zh':'en';try{localStorage.setItem('suntechLanguage',lang)}catch(e){}document.documentElement.lang=lang==='zh'?'zh-CN':'en';$('[data-en],[data-zh]').forEach(el=>{const v=el.dataset[lang];if(v!==undefined)el.innerHTML=v});$('[data-placeholder-en],[data-placeholder-zh]').forEach(el=>{const v=el.dataset['placeholder'+(lang==='zh'?'Zh':'En')];if(v!==undefined)el.placeholder=v});const btn=$('#langBtn');if(btn){btn.textContent=lang==='zh'?'English':'中文';btn.setAttribute('aria-label',lang==='zh'?'Switch to English':'切换到中文')}}
+function setLang(l){lang=l==='zh'?'zh':'en';try{localStorage.setItem('suntechLanguage',lang)}catch(e){}document.documentElement.lang=lang==='zh'?'zh-CN':'en';$$('[data-en],[data-zh]').forEach(el=>{const v=el.dataset[lang];if(v!==undefined)el.innerHTML=v});$$('[data-placeholder-en],[data-placeholder-zh]').forEach(el=>{const v=el.dataset['placeholder'+(lang==='zh'?'Zh':'En')];if(v!==undefined)el.placeholder=v});const btn=$('#langBtn');if(btn){btn.textContent=lang==='zh'?'English':'中文';btn.setAttribute('aria-label',lang==='zh'?'Switch to English':'切换到中文')}}
 $('#langBtn').onclick=()=>setLang(lang==='zh'?'en':'zh');
 $('#menuBtn').onclick=()=>$('#navlinks').classList.toggle('open');
 $('#adminOpen').onclick=()=>$('#loginPanel').classList.add('show');
