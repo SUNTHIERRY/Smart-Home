@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" role="img" aria-labelledby="title desc">
 <title id="title">UNV — Unlimited New View</title>
 <desc id="desc">Blue UNV lettering with the Unlimited New View tagline below.</desc>
-<text x="310" y="142" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="132" font-weight="800" letter-spacing="-12" fill="#1684d7">unv</text>
-<text x="518" y="92" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#1684d7">®</text>
-<text x="310" y="188" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" letter-spacing="2" fill="#1684d7">Unlimited New View</text>
+<text x="310" y="142" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="132" font-weight="800" letter-spacing="-12" fill="#1684d7">unv</text><text x="310" y="188" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600" letter-spacing="2" fill="#1684d7">Unlimited New View</text>
 </svg>
