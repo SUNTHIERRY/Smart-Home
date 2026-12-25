@@ -63,6 +63,7 @@ const defaults={};
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2300)}
 function setLang(l){
  lang=l==='zh'?'zh':'en';
+ try{sessionStorage.setItem('suntechLanguage',lang)}catch(e){}
  document.documentElement.lang=lang==='zh'?'zh-CN':'en';
  document.querySelectorAll('[data-en],[data-zh]').forEach(el=>{
   if(el.querySelector('[data-en],[data-zh]'))return;
