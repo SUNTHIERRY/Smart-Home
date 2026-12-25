@@ -94,6 +94,6 @@ $('#year').textContent=new Date().getFullYear();setLang('en');
 (()=>{const first=$(`[data-edit="prod1Name"]`);if(first){first.dataset.en="Smart Home";first.dataset.zh="智能家居";first.textContent=lang==="zh"?"智能家居":"Smart Home";}const second=$(`[data-edit="prod2Name"]`);if(second){second.dataset.en="Smart Lock";second.dataset.zh="智能门锁";second.textContent=lang==="zh"?"智能门锁":"Smart Lock";}})();;
 
 // Make each product card open its own detailed product page.
-$('article[data-product-url]').forEach(card=>{card.addEventListener('click',e=>{if(editing||e.target.closest('a,button'))return;window.location.href=card.dataset.productUrl});card.addEventListener('keydown',e=>{if(editing)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();window.location.href=card.dataset.productUrl}})});
+$$('article[data-product-url]').forEach(card=>{card.addEventListener('click',e=>{if(editing||e.target.closest('a,button'))return;window.location.href=card.dataset.productUrl});card.addEventListener('keydown',e=>{if(editing)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();window.location.href=card.dataset.productUrl}})});
 </script>
 </body></html>
