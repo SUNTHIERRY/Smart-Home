@@ -64,11 +64,11 @@
     const card=document.createElement("a");card.className="genata-product genata-with-image";card.href="genata-product.html?model="+encodeURIComponent(p.model);
     const img=document.createElement("img");img.loading="lazy";img.src=p.product_picture;img.alt=p.display_model+" product picture";
     const copy=document.createElement("div");copy.className="genata-copy";
-    const ml=document.createElement("span");ml.className="field-label";ml.textContent="Model";
+    const ml=document.createElement("span");ml.className="field-label";ml.dataset.en="Model";ml.dataset.zh="型号";ml.textContent="Model";
     const model=document.createElement("strong");model.textContent=p.display_model||p.model;
-    const dl=document.createElement("span");dl.className="field-label";dl.textContent="Description";
+    const dl=document.createElement("span");dl.className="field-label";dl.dataset.en="Description";dl.dataset.zh="产品描述";dl.textContent="Description";
     const desc=document.createElement("span");desc.className="description";desc.textContent=p.description;
-    const pl=document.createElement("span");pl.className="field-label";pl.textContent="Product Pictures";
+    const pl=document.createElement("span");pl.className="field-label";pl.dataset.en="Product Pictures";pl.dataset.zh="产品图片";pl.textContent="Product Pictures";
     copy.append(ml,model,dl,desc,pl);card.append(img,copy);grid.appendChild(card);
    });
    group.appendChild(grid);root.appendChild(group);
