@@ -1,0 +1,352 @@
+[
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-ES306D-P",
+    "display_model": "GNT-ES306D-P",
+    "description": "4GE(PoE)+2GE(UP-LINK) L2 Lite Cloud/Web Managed PoE Switch\n*PoE (1~4): 10/100/1000Mbps PoE ports (RJ45)\n*Uplink (5~6): 10/100/1000Mbps uplink ports (RJ45)\n*7KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Management Features:Web/Cloud;\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission;\n*L2 Features:VLAN;\n*Switching Capacity:12Gbps\n*Packet Forwarding Rate:9Mpps\n*Mac Address Table :2K\n*Working Temperature:-30 - 60℃\n*Power: 65W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*140 *43 mm",
+    "product_picture": "images/genata/GNT-ES306D-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-ES306DH-P",
+    "display_model": "GNT-ES306DH-P",
+    "description": "4GE(PoE)+1GE(UP-LINK)+1SFP L2 Lite Cloud/Web Managed PoE Switch\n*PoE (1~4): 10/100/1000Mbps PoE ports (RJ45)\n*Uplink (5): 10/100/1000Mbps uplink ports (RJ45)\n*SFP (6):1G/2.5G\n*7KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Management Features:Web/Cloud;\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission;\n*L2 Features:VLAN;\n*Switching Capacity:15Gbps\n*Packet Forwarding Rate:11.2Mpps\n*Mac Address Table :2K\n*Working Temperature:-30 - 60℃\n*Power: 60W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*140 *43 mm",
+    "product_picture": "images/genata/GNT-ES306DH-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-ES310D-P",
+    "display_model": "GNT-ES310D-P",
+    "description": "8GE(PoE)+2GE(UP-LINK) L2 Lite Cloud/Web Managed PoE Switch\n*PoE (1~8): 10/100/1000Mbps PoE ports (RJ45)\n*Uplink (9~10): 10/100/1000Mbps uplink ports (RJ45)\n*7KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Safety Features：Support broadcast storm suppression, port speed limit, DHCP Snooping；\n*Management Features:Web/Cloud\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Port isolation, Speed management\n*L2 Features：Support Port Mirroring, loop protection, cable detection, rapid spanning tree protocol,VLAN;\n*Switching Capacity:20Gbps\n*Packet Forwarding Rate:14.88Mpps\n*Mac Address Table :8K\n*Working Temperature:-30 - 60℃\n*Power: 120W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*140 *43 mm",
+    "product_picture": "images/genata/GNT-ES310D-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-ES310DH-P",
+    "display_model": "GNT-ES310DH-P",
+    "description": "8GE(PoE)+1GE(UP-LINK)+1SFP L2 Lite Cloud/Web Managed PoE Switch\n*PoE (1~8): 10/100/1000Mbps PoE ports (RJ45)\n*Uplink (9): 10/100/1000Mbps uplink ports (RJ45)\n*SFP (10):1G/2.5G\n*7KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Safety Features：Support broadcast storm suppression, port speed limit, DHCP Snooping；\n*Management Features:Web/Cloud\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Port isolation, Speed management\n*L2 Features：Support Port Mirroring, loop protection, cable detection, rapid spanning tree protocol,VLAN;\n*Switching Capacity:23Gbps\n*Packet Forwarding Rate:17.1Mpps\n*Mac Address Table :8K\n*Working Temperature:-30 - 60℃\n*Power: 120W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*140 *43 mm",
+    "product_picture": "images/genata/GNT-ES310DH-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-ES310DH2-P",
+    "display_model": "GNT-ES310DH2-P",
+    "description": "8GE(PoE)+2SFP L2 Lite Cloud/Web Managed PoE Switch\n*PoE (1~8): 10/100/1000Mbps PoE ports (RJ45)\n*SFP (9~10):1G/2.5G\n*7KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Safety Features：Support broadcast storm suppression, port speed limit, DHCP Snooping；\n*Management Features:Web/Cloud\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Port isolation, Speed management\n*L2 Features：Support Port Mirroring, loop protection, cable detection, rapid spanning tree protocol,VLAN;\n*Switching Capacity:26Gbps\n*Packet Forwarding Rate:19.3Mpps\n*Mac Address Table :8K\n*Working Temperature:-30 - 60℃\n*Power: 120W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*140 *43 mm",
+    "product_picture": "images/genata/GNT-ES310DH2-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-ES320RS2-P",
+    "display_model": "GNT-ES320RS2-P",
+    "description": "16GE(PoE)+2GE(UP-LINK)+2SFP  L2 Lite Cloud/Web Managed PoE Switch\n*PoE (1~16): 10/100/1000Mbps PoE ports (RJ45)\n*Uplink (17~18): 10/100/1000Mbps uplink ports (RJ45)\n*SFP (19~20): 10/100/1000Mbps SFP No-combo ports\n*7KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Safety Features：Support broadcast storm suppression, port speed limit, DHCP Snooping；\n*Management Features:Web/Cloud\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Port isolation, Speed management\n*L2 Features：Support Port Mirroring, loop protection, cable detection, rapid spanning tree protocol,VLAN;\n*Switching Capacity:40Gbps\n*Packet Forwarding Rate:29.8Mpps\n*Mac Address Table :8K\n*Working Temperature:-30 - 60℃\n*Power: 195W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 440*180 *45 mm",
+    "product_picture": "images/genata/GNT-ES320RS2-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-ES328RS2-P",
+    "display_model": "GNT-ES328RS2-P",
+    "description": "24GE(PoE)+2GE(UP-LINK)+2SFP  L2 Lite Cloud/Web Managed PoE Switch\n*PoE (1~24): 10/100/1000Mbps PoE ports (RJ45)\n*Uplink (25~26): 10/100/1000Mbps uplink ports (RJ45)\n*SFP (27~28): 10/100/1000Mbps SFP No-combo ports\n*7KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Safety Features：Support broadcast storm suppression, port speed limit, DHCP Snooping；\n*Management Features:Web/Cloud\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Port isolation, Speed management\n*L2 Features：Support Port Mirroring, loop protection, cable detection, rapid spanning tree protocol,VLAN;\n*Switching Capacity:56Gbps\n*Packet Forwarding Rate:41.7Mpps\n*Mac Address Table :8K\n*Working Temperature:-30 - 60℃\n*Power: 300W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 440*180 *45 mm",
+    "product_picture": "images/genata/GNT-ES328RS2-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-G2428GF",
+    "display_model": "GNT-G2428GF",
+    "description": "24GE+4SFP  L2 Lite Cloud/Web Managed Switch\n*Port (1~24): 10/100/1000Mbps ports (RJ45)\n*SFP (27~30): 10/100/1000Mbps SFP No-combo ports\n*7KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Safety Features：Support broadcast storm suppression, port speed limit, DHCP Snooping；\n*Management Features:Web/Cloud\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, ,Port isolation, Speed management\n*L2 Features：Support Port Mirroring, loop protection, cable detection, rapid spanning tree protocol,VLAN;\n*Switching Capacity:56Gbps\n*Packet Forwarding Rate:42Mpps\n*Mac Address Table :8K\n*Working Temperature:-30 - 60℃\n*Power: 12W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 440*180 *45 mm",
+    "product_picture": "images/genata/GNT-G2428GF.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-DS108UD-P6",
+    "display_model": "GNT-DS108UD-P6",
+    "description": "6FE(PoE)+2GE(UP-LINK) L2 Lite Cloud/Web Managed PoE++ Switch\n*PoE (1~5): 10/100Mbps PoE ports (RJ45)\n*PoE (6): 10/100Mbps PoE ports (RJ45), Support bt 60W High Power\n*Uplink (7~8): 10/100/1000Mbps uplink ports (RJ45)\nPort (1~6): 10/100Mbps 130meters; 10Mbps Auto-adaption 250meters\nFactory IP: 10.253.10.253;\nDefault password: admin\n*6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Management Features:Web/Cloud;\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Support Locator Flash;\n*Switching Capacity:5.2Gbps\n*Packet Forwarding Rate:3.86Mpps\n*Mac Address Table :2K\n*Working Temperature:-30 - 60℃\n*Power: 65W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*80*36 mm",
+    "product_picture": "images/genata/GNT-DS108UD-P6.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-DS110UD-P",
+    "display_model": "GNT-DS110UD-P",
+    "description": "8FE(PoE)+2GE(UP-LINK) L2 Lite Cloud/Web Managed PoE++ Switch\n*PoE (1~6): 10/100Mbps PoE ports (RJ45)\n*PoE (7~8): 10/100Mbps PoE ports (RJ45),Support bt 60W High Power\n*Uplink (9~10): 10/100/1000Mbps uplink ports (RJ45)\nPort (1~8): 10/100Mbps 130meters; 10Mbps Auto-adaption 250meters\nFactory IP: 10.253.10.253;\nDefault password: admin\n*6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Management Features:Web/Cloud;\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Support Locator Flash;\n*Switching Capacity:5.6Gbps\n*Packet Forwarding Rate:4.16Mpps\n*Mac Address Table :2K\n*Working Temperature:-30 - 60℃\n*Power: 120W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*140*43 mm",
+    "product_picture": "images/genata/GNT-DS110UD-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-DS110UF-P",
+    "display_model": "GNT-DS110UF-P",
+    "description": "8FE(PoE)+2GE(UP-LINK) L2 Lite Cloud/Web Managed PoE++ Outdoor Switch\n*PoE (1~6): 10/100Mbps PoE ports (RJ45)\n*PoE (7~8): 10/100Mbps PoE ports (RJ45),Support bt 60W High Power\n*Uplink (9~10): 10/100/1000Mbps uplink ports (RJ45)\nPort (1~8): 10/100Mbps 130meters; 10Mbps Auto-adaption 250meters\nFactory IP: 10.253.10.253;\nDefault password: admin\n*6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Management Features:Web/Cloud;\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Support Locator Flash;\n*Switching Capacity:5.6Gbps\n*Packet Forwarding Rate:4.16Mpps\n*Mac Address Table :2K\n*Working Temperature:-30 - 60℃\n*Power: 120W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*140*43 mm",
+    "product_picture": "images/genata/GNT-DS110UF-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-DS112UD-P10",
+    "display_model": "GNT-DS112UD-P10",
+    "description": "8FE(PoE)+2GE(UP-LINK) L2 Lite Cloud/Web Managed PoE++ Switch\n*PoE (1~8): 10/100Mbps PoE ports (RJ45)\n*PoE (9~10): 10/100/1000Mbps PoE ports (RJ45), Support bt 60W High Power \n*Uplink (11~12): 10/100/1000Mbps uplink ports (RJ45)\nPort (1~8): 10/100Mbps 130meters; 10Mbps Auto-adaption 250meters\nFactory IP: 10.253.10.253;\nDefault password: admin\n*6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Management Features:Web/Cloud;\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Support Locator Flash;\n*Switching Capacity:9.6Gbps\n*Packet Forwarding Rate:7.1Mpps\n*Mac Address Table :2K\n*Working Temperature:-30 - 60℃\n*Power: 120W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 190*140*43 mm",
+    "product_picture": "images/genata/GNT-DS112UD-P10.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-DS118UD-P",
+    "display_model": "GNT-DS118UD-P",
+    "description": "16FE(PoE)+2GE(UP-LINK) L2 Lite Cloud/Web Managed PoE++ Switch\n*PoE (1~14): 10/100Mbps PoE ports (RJ45)\n*PoE (15~16):10/100Mbps PoE ports (RJ45), Support bt 60W High Power\n*Uplink (17~18): 10/100/1000Mbps uplink ports (RJ45)\nPort (1~16): 10/100Mbps 130meters; 10Mbps Auto-adaption 250meters\nFactory IP: 10.253.10.253;\nDefault password: admin\n*6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Management Features:Web/Cloud;\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Support Locator Flash;\n*Switching Capacity:7.2Gbps\n*Packet Forwarding Rate:5.35Mpps\n*Mac Address Table :2K\n*Working Temperature:-30 - 60℃\n*Power: 240W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 270*170*45 mm",
+    "product_picture": "images/genata/GNT-DS118UD-P.png"
+  },
+  {
+    "category": "L2 Lite Web Cloud -3",
+    "model": "GNT-DS126UR-P",
+    "display_model": "GNT-DS126UR-P",
+    "description": "24FE(PoE)+2GE(UP-LINK) L2 Lite Cloud/Web Managed PoE++ Switch\n*PoE (1~22): 10/100Mbps PoE ports (RJ45)\n*PoE (23~24):10/100Mbps PoE ports (RJ45), Support bt 60W High Power\n*Uplink (25~26): 10/100/1000Mbps uplink ports (RJ45)\nPort (1~24): 10/100Mbps 130meters; 10Mbps Auto-adaption 250meters\nFactory IP: 10.253.10.253;\nDefault password: admin\n*6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge;\n*Management Features:Web/Cloud;\n*Port Management：Support port status display, port traffic statistics, port duplex/negotiation rate configuration, Port Flow Control, 250 meters transmission,Support Locator Flash;\n*Switching Capacity:8.8Gbps\n*Packet Forwarding Rate:6.54Mpps\n*Mac Address Table :2K\n*Working Temperature:-30 - 60℃\n*Power: 360W\n*Power input: AC 100V~240V/ 50～60Hz\n*Size: 270*170*45 mm",
+    "product_picture": "images/genata/GNT-DS126UR-P.png"
+  },
+  {
+    "category": "IP65 Outdoor",
+    "model": "GNT-P9828F6",
+    "display_model": "GNT-P9828F6",
+    "description": "8FE(PoE)+2FE(UP-LINK) AI Waterproof PoE Switch\n■2*100Mbps up-link + 8*10Mbps/100Mbps PoE port \n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:2Gbps\n■Mac address: 2K\n ■Max distance: 130M(100Mbps)\n■Power input: AC 90V~240V  / 120W / 50～60Hz\n■Size: : 310*260*100mm\n■Package Include : \nAC Power Cable, User Manual, \nInstallation Kits (Steel hoops, Waterproof pipes, Wall mounting ears)",
+    "product_picture": "images/genata/GNT-P9828F6.jpeg"
+  },
+  {
+    "category": "IP65 Outdoor",
+    "model": "GNT-P1210F6",
+    "display_model": "GNT-P1210F6",
+    "description": "8FE(PoE)+2GE(UP-LINK)   AI Hybrid Waterproof PoE Switch\n■2*1000Mbps Uplink ports + 8*100Mbps PoE ports\n■Ports(1-6) Support IEEE 802.3af/at protocol,\n■Ports(7-8) Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 5.6Gbps.\n■Mac Address: 8K\n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nAC Power Cable, User Manual, \nInstallation Kits (Steel hoops, Waterproof pipes, Wall mounting ears)",
+    "product_picture": "images/genata/GNT-P1210F6.png"
+  },
+  {
+    "category": "IP65 Outdoor",
+    "model": "GNT-P4804F6",
+    "display_model": "GNT-P4804F6",
+    "description": "6FE(PoE)&2GE(PoE)+2GE(UP-LINK)+1SFP  AI Hybrid Waterproof PoE Switch\n■1*1000Mbps SFP Port+2*1000Mbps Uplink ports +2*1000Mbps PoE port(Compatible uplink) + 6*100Mbps PoE ports\n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/ bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 11.2Gbps.\n■Mac Address: 8K\n■Max transmission distance: 130 m\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 310*260*100mm\n■Package Include : \nAC Power Cable, User Manual, \nInstallation Kits (Steel hoops, Waterproof pipes, Wall mounting ears)",
+    "product_picture": "images/genata/GNT-P4804F6.jpeg"
+  },
+  {
+    "category": "IP65 Outdoor",
+    "model": "GNT-P4813F6",
+    "display_model": "GNT-P4813F6",
+    "description": "15FE & 1GE+2GE(UP-LINK)+1SFP \n■1*1000Mbps SFP Port+2*1000Mbps Uplink ports +1* 1000Mbps PoE port(Compatible uplink) + 15*100Mbps PoE ports\n■Ports(1-14)Support IEEE 802.3af/at protocol\n■Ports(15-16)Support IEEE 802.3af/at/bt 60w protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 11Gbps.\n■Mac Address: 8K\n■Max transmission distance: 250m\n■Power input: AC 90~240V / 300W / 50～60Hz\n■Size: 310*260*100mm\n■Package Include : \nAC Power Cable, User Manual, \nInstallation Kits (Steel hoops, Waterproof pipes, Wall mounting ears)",
+    "product_picture": "images/genata/GNT-P4813F6.jpeg"
+  },
+  {
+    "category": "IP65 Outdoor",
+    "model": "GNT-P1012G6-F",
+    "display_model": "GNT-P1012G6-F",
+    "description": "8GE(PoE)+2GE(Up-Link)+2SFP AI Gigabit Waterproof PoE Switch\n■2*1000Mbps SFP Port+2*1000Mbps Uplink ports +8*1000Mbps PoE ports\n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 24Gbps.\n■Mac Address: 8K\n■Max transmission distance: 130 m\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 310*260*100mm\n■Package Include : \nAC Power Cable, User Manual, \nInstallation Kits (Steel hoops, Waterproof pipes, Wall mounting ears)",
+    "product_picture": "images/genata/GNT-P1012G6-F.jpeg"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES06ED-P",
+    "display_model": "GNT-ES06ED-P",
+    "description": "4FE(PoE)+2FE(UP-LINK) AI PoE Switch\n■2*100Mbps  up-link +4*100Mbps PoE port \n■Ports(1-3)Support IEEE 802.3af/at protocol\n■Ports(4)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■Bandwidth:1.2Gbps\n■Mac address: 2K \n■Max distance: 130m(100Mbps)\n■Power input: AC 90~240V  /  65W / 50～60Hz\n■Size: 190*80*36mm (L*W*H)\n■Package Include : \nUser Manual;AC cable;",
+    "product_picture": "images/genata/GNT-ES06ED-P.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P9206EA",
+    "display_model": "GNT-P9206EA",
+    "description": "4FE+2FE(UP-LINK) \n■2*100Mbps Up-link +4*100Mbps PoE port \n■Ports(1-3)Support IEEE 802.3af/at protocol\n■Ports(4)Support IEEE 802.3af/at/bt 60Wprotocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:1.2Gbps\n■Mac address: 2K \n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V  /  65W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P9206EA.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES06ED-P-E",
+    "display_model": "GNT-ES06ED-P-E",
+    "description": "4FE+2FE(UP-LINK) \n■2*100Mbps Up-link +4*100Mbps PoE port \n■Ports(1-3)Support IEEE 802.3af/at protocol\n■Ports(4)Support IEEE 802.3af/at/bt 60Wprotocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:1.2Gbps\n■Mac address: 2K \n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V  /  65W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES06ED-P-E.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES08ED-P6",
+    "display_model": "GNT-ES08ED-P6",
+    "description": "6FE(PoE)+2FE(UP-LINK) AI PoE Switch\n■2*100Mbps  up-link +6*100Mbps PoE port \n■Ports(1-3)Support IEEE 802.3af/at protocol\n■Ports(4)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■Bandwidth:1.6Gbps\n■Mac address: 2K \n■Max distance: 130m(100Mbps)\n■Power input: AC 90~240V  /  65W / 50～60Hz\n■Size: 190*80*36mm (L*W*H)\n■Package Include : \nUser Manual;AC cable;",
+    "product_picture": "images/genata/GNT-ES08ED-P6.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P9109EA",
+    "display_model": "GNT-P9109EA",
+    "description": "8FE(PoE)+1FE(UP-LINK) \n■1*100Mbps up-link + 8*100Mbps PoE port \n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:1.8Gbps\n■Mac address: 2K\n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC90V~240V  / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P9109EA.jpeg"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES10ED-P",
+    "display_model": "GNT-ES10ED-P",
+    "description": "8FE(PoE)+2FE(UP-LINK) AI PoE Switch\n■2*100Mbps  up-link +8*10Mbps/100Mbps PoE port \n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:2Gbps\n■Mac address: 2K \n ■Max distance: 130M(100Mbps)\n■Power input: AC 90~240V  /  120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual;  AC cable;",
+    "product_picture": "images/genata/GNT-ES10ED-P.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P9828V6",
+    "display_model": "GNT-P9828V6",
+    "description": "8FE(PoE)+2FE(UP-LINK) AI PoE Switch\n■2*100Mbps  up-link +8*10Mbps/100Mbps PoE port \n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:2Gbps\n■Mac address: 2K \n ■Max distance: 130M(100Mbps)\n■Power input: AC 90~240V  /  120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P9828V6.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES12ED-P10",
+    "display_model": "GNT-ES12ED-P10",
+    "description": "10FE(PoE)+2FE(UP-LINK) AI PoE Switch\n■2*100Mbps  up-link +10*10Mbps/100Mbps PoE port \n■Ports(1-8)Support IEEE 802.3af/at protocol\n■Ports(9-10)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:2.4Gbps\n■Mac address: 2K \n ■Max distance: 130M(100Mbps)\n■Power input: AC 90~240V  /  120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES12ED-P10.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P1210SG",
+    "display_model": "GNT-P1210SG",
+    "description": "8FE(PoE)+2GE(UP-LINK)   AI Hybrid PoE Switch\n■2*1000Mbps Uplink ports + 8*100Mbps PoE ports\n■Ports(1-6) Support IEEE 802.3af/at protocol,\n■Ports(7-8) Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 5.6Gbps.\n■Mac Address: 8K\n■Max distance: 130M(100Mbps)\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P1210SG.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES10UD-P-E",
+    "display_model": "GNT-ES10UD-P-E",
+    "description": "8FE(PoE)+2GE(UP-LINK)   AI Hybrid PoE Switch\n■2*1000Mbps Uplink ports + 8*100Mbps PoE ports\n■Ports(1-6) Support IEEE 802.3af/at protocol,\n■Ports(7-8) Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 5.6Gbps.\n■Mac Address: 8K\n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES10UD-P-E.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES12UD-P10",
+    "display_model": "GNT-ES12UD-P10",
+    "description": "8FE(PoE)&2GE(PoE)+2GE(UP-LINK)  \n■ 8*100Mbps PoE & 2*1000Mbps PoE ports+2*1000Mbps Uplink \n■Ports(1-8) Support IEEE 802.3af/at protocol,\n■Ports(9-10) Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 9.6Gbps.\n■Mac Address: 8K\n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES12UD-P10.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P4804V6",
+    "display_model": "GNT-P4804V6",
+    "description": "6FE&2GE+2GE(UP-LINK) +1SFP\n■1*1000Mbps SFP Port+2*1000Mbps Uplink+2*1000Mbps PoE (Compatible uplink) + 6*100Mbps PoE ports\n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 11.2Gbps.\n■Mac Address: 8K\n■Max distance: 130M(100Mbps)\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P4804V6.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES14UDH2-P",
+    "display_model": "GNT-ES14UDH2-P (Old name: GNT-P1614ES)",
+    "description": "8FE+4GE(UP-LINK) +2SFP(1G/2.5G)\n■2*(1G/2.5G) SFP Port+4*1000Mbps Uplink+ 8*100Mbps PoE ports\n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 19.6Gbps.\n■Mac Address: 8K\n■Max distance:  130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES14UDH2-P-Old-name-GNT-P1614ES.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES18UD-P",
+    "display_model": "GNT-ES18UD-P",
+    "description": "16FE(PoE)+2GE(UP-LINK)\n■2*1000Mbps ports + 16*100Mbps PoE ports\n■Ports(1-14)Support IEEE 802.3af/at protocol\n■Ports(15-16)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 7.2Gbps；\n■MAC address: 8K\n■Max distance:port (1~15) 130M(100Mbps)/250M(10Mbps);\nport(16) 130m(100Mbps) \n■Power input: AC 90~240V / 240W / 50～60Hz\nSize: 270*170*45mm (L*W*H)\n■Package Include : \n19inch Rack Earing 1 Pair; User Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES18UD-P.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES20UDH2-P",
+    "display_model": "GNT-ES20UDH2-P",
+    "description": "16FE(PoE)+2GE(UP-LINK)+2SFP(1G/2.5G)\n■2*(1G/2.5G) SFP Port+2*1000Mbps ports + 16*100Mbps PoE ports\n■Ports(1-14)Support IEEE 802.3af/at protocol\n■Ports(15-16)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 17.2Gbps；\n■MAC address: 8K\n■Max distancee:\nPort (1~15) 130M(100Mbps)/250M(10Mbps);\nPort(16) 130m(100Mbps) ;\n■Power input: AC 90~240V / 240W / 50～60Hz\nSize: 270*170*45mm (L*W*H)\n■Package Include : \n19inch Rack Earing 1 Pair; User Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES20UDH2-P.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P4813V6",
+    "display_model": "GNT-P4813V6",
+    "description": "15FE & 1GE+2GE(UP-LINK)+1SFP \n■1*1000Mbps SFP Port+2*1000Mbps Uplink ports +1* 1000Mbps PoE port(Compatible uplink) + 15*100Mbps PoE ports\n■Ports(1-14)Support IEEE 802.3af/at protocol\n■Ports(15-16)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 11Gbps.\n■Mac Address: 8K\n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V / 300W / 50～60Hz\n■Size: 440*180*45mm (L*W*H)\n■Package Include : \n19inch Rack Earing 1 Pair; User Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P4813V6.jpeg"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES20URH2-P-E",
+    "display_model": "GNT-ES20URH2-P-E",
+    "description": "16FE(PoE)+2GE(UP-LINK)+2SFP(1G/2.5G)\n■2*(1G/2.5G) SFP Port+2*1000Mbps ports + 16*100Mbps PoE ports\n■Ports(1-14)Support IEEE 802.3af/at protocol\n■Ports(15-16)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 17.2Gbps；\n■MAC address: 8K\n■Max distancee:\nPort (1~15) 130M(100Mbps)/250M(10Mbps);\nPort(16) 130m(100Mbps) ;\n■Power input: AC 90~240V / 300W / 50～60Hz\nSize: 440*180*45mm (L*W*H)\n■Package Include : \n19inch Rack Earing 1 Pair; User Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES20URH2-P-E.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES28URH2-P",
+    "display_model": "GNT-ES28URH2-P",
+    "description": "24FE(PoE)+2GE(UP-LINK)  +2SFP(1G/2.5G)\n■2*1000Mbps Uplink ports +2*(1G/2.5G) SFP Port + 24*100Mbps PoE ports\n■Ports(1-22)Support IEEE 802.3af/at protocol\n■Ports(23-24)Support IEEE 802.3af/at/bt 60W protocol\n■Ports(25-26) 1000Mbps UP-LINK\n■Ports(27-28) 1G/2.5G SFP\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 18.8Gbps.\n■Mac Address: 8K\n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V / 300W / 50～60Hz\n■Size: 440*180*45mm (L*W*H)\n■Package Include : \n19inch Rack Earing 1 Pair; User Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES28URH2-P.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES28URH2-P-E",
+    "display_model": "GNT-ES28URH2-P-E",
+    "description": "24FE(PoE)+2GE(UP-LINK)  +2SFP(1G/2.5G)\n■2*1000Mbps Uplink ports +2*(1G/2.5G) SFP Port + 24*100Mbps PoE ports\n■Ports(1-22)Support IEEE 802.3af/at protocol\n■Ports(23-24)Support IEEE 802.3af/at/bt 60W protocol\n■Ports(25-26) 1000Mbps UP-LINK\n■Ports(27-28) 1G/2.5G SFP\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 18.8Gbps.\n■Mac Address: 8K\n■Max distance: 130M(100Mbps)/250M(10Mbps)\n■Power input: AC 90~240V / 300W / 50～60Hz\n■Size: 440*180*45mm (L*W*H)\n■Package Include : \n19inch Rack Earing 1 Pair; User Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES28URH2-P-E.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES06GD-P",
+    "display_model": "GNT-ES06GD-P",
+    "description": "4GE(PoE)+2GE(UP-LINK) AI Gigabit PoE Switch\n■2*1000Mbps up-link +4*1000Mbps PoE port \n■Ports(1-3)Support IEEE 802.3af/at protocol\n■Ports(4)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:12Gbps\n■Mac address: 8K \n■Max distance: 130M\n■Power input: AC90V~240V  /  65W / 50～60Hz\n■Size: 190*80*36mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES06GD-P.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES07GDH2-P",
+    "display_model": "GNT-ES07GDH2-P (Old name: GNT-ES07GDS-P)",
+    "description": "4GE(PoE)+1GE(UP-LINK)+2(1G/2.5G) SFP AI Gigabit PoE Switch\n■1*1000Mbps up-link +2*(1G/2.5G) SFP Port\n■Ports(1-3)Support IEEE 802.3af/at protocol\n■Ports(4)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:20Gbps\n■Mac address: 2K \n■Max distance: 130M\n■Power input: AC90V~240V  /  65W / 50～60Hz\n■Size: 190*80*36mm(L*W*H)\n■Package Include : \nUser Manual;AC cable;",
+    "product_picture": "images/genata/GNT-ES07GDH2-P-Old-Model-GNT-ES07GDS-P.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P1006GA",
+    "display_model": "GNT-P1006GA",
+    "description": "4GE(PoE)+1GE(UP-LINK)+1SFP AI Gigabit PoE Switch\n■1*1000Mbps up-link +1*SFP+4*1000Mbps PoE port \n■Ports(1-3)Support IEEE 802.3af/at protocol\n■Ports(4)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth:12Gbps\n■Mac address: 8K \n■Max distance: 130M\n■Power input: AC90V~240V  /  65W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P1006GA.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P1210G7",
+    "display_model": "GNT-P1210G7",
+    "description": "8GE(POE)+2GE(UP-LINK)\n* Support IEE802.3af/at/bt 60W\n* 6KV lightning protection, 8KV Electro-Static,surge protection,anti-reverse\nconnection, overcurrent protection, over-voltage protection,over-temperature\nprotection, Short circuit protection\n* PoE Port: Port(1~8)*1000M\n* PoE++ Port: bt Port(7~8) 60W\n* UP-LINK: Port(L1~L2)*1000M.\n* Bandwidth: 20Gbps ,MAC address: 8K\n* Al Watchdog: Automatic detection, Automatic restart\n* Support 4core 12+/36-Power Supply&Support 8 core 1245+/3678-power supply\n* Power: 120W\n* Max distance: 130M\n* Operating Temperature: -30°C~60°C\n* Storage Temperature: -40°C~70°C\n* Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P1210G7.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-P1012G6",
+    "display_model": "GNT-P1012G6",
+    "description": "8GE(PoE)+2GE(UP-LINK)+2SFP AI Gigabit PoE Switch\n■2*1000Mbps SFP Port+2*1000Mbps Uplink ports +8*1000Mbps PoE ports\n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 24Gbps.\n■Mac Address: 8K\n■Max distance: 130M\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-P1012G6.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES12GDH2-P",
+    "display_model": "GNT-ES12GDH2-P (Old name: GNT-P1412G6)",
+    "description": "8GE(PoE)+2GE(UP-LINK)+2SFP (1G/2.5G)\n■2*(1G/2.5G) SFP Port+2*1000Mbps Uplink ports +8*1000Mbps PoE ports\n■Ports(1-6)Support IEEE 802.3af/at protocol\n■Ports(7-8)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 30Gbps.\n■Mac Address: 8K\n■Max distance: 130M\n■Power input: AC 90~240V / 120W / 50～60Hz\n■Size: 190*140*43mm(L*W*H)\n■Package Include : \nUser Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES12GDH2-P-Old-name-GNT-P1412G6.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES20GDH2-P",
+    "display_model": "GNT-ES20GDH2-P",
+    "description": "16GE(PoE)+2GE(UP-LINK) +2SFP*(1G/2.5G)\n■2*(1G/2.5G) SFP Port++2*1000Mbps Uplink ports+16*1000Mbps PoE ports+\n■Ports(1-14)Support IEEE 802.3af/at protocol\n■Ports(15-16)Support IEEE 802.3af/at/bt 60W protocol\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 46Gbps.\n■Mac Address: 8K\n■Max distance: 130M\n■Power input: AC 90~240V / 240W / 50～60Hz\n■Size: 270*170*45mm (L*W*H)\n■Package Include : \n19inch Rack Earing 1 Pair; User Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES20GDH2-P.png"
+  },
+  {
+    "category": "Indoor PoE Switch",
+    "model": "GNT-ES28GRH2-P",
+    "display_model": "GNT-ES28GRH2-P",
+    "description": "24GE(PoE)+2 GE Uplink + +2SFP*(1G/2.5G)\n■2*(1G/2.5G) SFP Port+24*1000Mbps PoE +2*uplink\n■Ports(1-22)Support IEEE 802.3af/at protocol\n■Ports(23-24)Support IEEE 802.3af/at/bt 60W protocol\n■Ports(25-26) Gigabyte Uplink;\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■AI Watchdog 2.0 :Automatic detection,Automatic restart.\n■Bandwidth: 62Gbps.\n■Mac Address: 8K\n■Max distance: 130M\n■Power input: AC 90~240V / 300W / 50～60Hz\n■Size: 430*180*45mm (L*W*H)\n■Package Include : \n19inch Rack Earing 1 Pair; User Manual; AC cable;",
+    "product_picture": "images/genata/GNT-ES28GRH2-P.png"
+  },
+  {
+    "category": "EL Network Switch",
+    "model": "GNT-E9005EL",
+    "display_model": "GNT-E9005EL",
+    "description": "5FE Unmanaged Megabytes Switch(Plastic case)\n■5*100Mbps port \n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■Bandwidth:1Gbps\n■Mac address: 2K \n■Max transmission distance: 130M(100Mbps)\n■Power input: AC 90-264V   3W\n■Size: 94*69*24mm(L*W*H)\n■ AC power cable integrated with device together，Only European plugs and two-pin US plugs",
+    "product_picture": "images/genata/GNT-E9005EL.jpeg"
+  },
+  {
+    "category": "EL Network Switch",
+    "model": "GNT-E9008EL",
+    "display_model": "GNT-E9008EL",
+    "description": "8FE Unmanaged Megabytes Switch(Plastic case)\n■8*100Mbps port \n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■Bandwidth:1.6Gbps\n■Mac address: 2K \n■Max transmission distance: 130M(100Mbps)\n■Power input: AC 90-264V   3W\n■Size: 138*69*25mm(L*W*H)\n■ AC power cable integrated with device together，Only European plugs and two-pin US plugs",
+    "product_picture": "images/genata/GNT-E9008EL.png"
+  },
+  {
+    "category": "EL Network Switch",
+    "model": "GNT-G1005EL",
+    "display_model": "GNT-G1005EL",
+    "description": "5GE Unmanaged Gigabit Switch(Plastic case)\n■5*1000Mbps port \n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■Bandwidth:10Gbps\n■Mac address: 8K \n■Max transmission distance: 130M(1000Mbps)\n■Power input: AC AC 90-264V   3W\n■Size: 94*69*24mm(L*W*H)\n■ AC power cable integrated with device together，Only European plugs and two-pin US plugs",
+    "product_picture": "images/genata/GNT-G1005EL.jpeg"
+  },
+  {
+    "category": "EL Network Switch",
+    "model": "GNT-G1008EL",
+    "display_model": "GNT-G1008EL",
+    "description": "8GE Unmanaged Gigabit Switch(Plastic case)\n■8*1000Mbps ports\n■6KV Lightning protection,8KV electro-static protection,Short-circuit protection,Over-Temperature protection,Preventing surge\n■Bandwidth: 16Gbps.\n■Mac Address: 8K\n■Max transmission distance: 130M(1000Mbps)\n■Power input: AC 90-264V  3W\n■Size: 138*69*25mm(L*W*H)\n■ AC power cable integrated with device together，Only European plugs and two-pin US plugs",
+    "product_picture": "images/genata/GNT-G1008EL.png"
+  }
+]
