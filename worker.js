@@ -69,11 +69,11 @@ export default {
       const password=String(body.password||"");
       if(username!==(env.ADMIN_USERNAME||"sunjiejie") || !safeEqual(password,env.ADMIN_PASSWORD))return json({error:"Incorrect username or password"},401);
       const token=await makeSession(env);
-      return json({ok:true},{status:200,headers:{"set-cookie":cookie(token)}});
+      return json({ok:true},200,{"set-cookie":cookie(token)});
     }
     if(url.pathname==="/api/logout" && request.method==="POST") {
       if(!sameOrigin(request))return json({error:"Invalid request origin"},403);
-      return json({ok:true},{status:200,headers:{"set-cookie":cookie("",0)}});
+      return json({ok:true},200,{"set-cookie":cookie("",0)});
     }
     if(url.pathname==="/api/session" && request.method==="GET") {
       return json({authenticated:await isAdmin(request,env)});
