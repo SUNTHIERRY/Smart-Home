@@ -1,7 +1,17 @@
 {
-  "name": "suntech-products",
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "smart-home",
+  "main": "./worker.js",
   "compatibility_date": "2026-12-23",
   "assets": {
-    "directory": "."
-  }
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SITE_DATA",
+      "id": "ac8360b949d64341847788d2ca480053"
+    }
+  ]
 }
