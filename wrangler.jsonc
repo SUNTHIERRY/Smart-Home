@@ -23,11 +23,5 @@
       "id": "ac8360b949d64341847788d2ca480053"
     }
   ],
-  "keep_vars": true,
-  "secrets": {
-    "required": [
-      "ADMIN_PASSWORD",
-      "SESSION_SECRET"
-    ]
-  }
+  "keep_vars": true
 }
