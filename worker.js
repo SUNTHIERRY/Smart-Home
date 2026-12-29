@@ -63,7 +63,8 @@ export default {
     const url=new URL(request.url);
     if(url.pathname==="/api/login" && request.method==="POST") {
       if(!sameOrigin(request))return json({error:"Invalid request origin"},403);
-      if(!env.ADMIN_PASSWORD || !env.SESSION_SECRET)return json({error:"Admin secrets are not configured"},503);
+      const missingSecrets=[!env.ADMIN_PASSWORD?"ADMIN_PASSWORD":null,!env.SESSION_SECRET?"SESSION_SECRET":null].filter(Boolean);
+      if(missingSecrets.length)return json({error:"Worker is missing: "+missingSecrets.join(", ")},503);
       let body; try { body=await request.json(); } catch { return json({error:"Invalid JSON"},400); }
       const username=String(body.username||"");
       const password=String(body.password||"");
