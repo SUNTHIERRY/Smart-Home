@@ -6,9 +6,9 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/api/*", "/media/*"]
   },
-  "kv_namespaces": [
+  "r2_buckets": [\n    {\n      "binding": "SITE_IMAGES",\n      "bucket_name": "suntech-site-images"\n    }\n  ],\n  "kv_namespaces": [
     {
       "binding": "SITE_DATA",
       "id": "ac8360b949d64341847788d2ca480053"
