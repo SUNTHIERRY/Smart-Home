@@ -78,6 +78,27 @@ export default {
     if(url.pathname==="/api/session" && request.method==="GET") {
       return json({authenticated:await isAdmin(request,env)});
     }
+    if(url.pathname.startsWith("/media/") && request.method==="GET") {
+      if(!env.SITE_IMAGES)return new Response("Image storage is not configured", {status:503});
+      const key=url.pathname.slice("/media/".length);
+      if(!key.startsWith("site/") || key.includes(".."))return new Response("Not found",{status:404});
+      const object=await env.SITE_IMAGES.get(key);
+      if(!object)return new Response("Not found",{status:404});
+      return new Response(object.body,{headers:{"content-type":object.httpMetadata?.contentType||"application/octet-stream","cache-control":"public, max-age=31536000, immutable","etag":object.httpEtag}});
+    }
+    if(url.pathname==="/api/upload-image" && request.method==="POST") {
+      if(!sameOrigin(request))return json({error:"Invalid request origin"},403);
+      if(!await isAdmin(request,env))return json({error:"Authentication required"},401);
+      if(!env.SITE_IMAGES)return json({error:"Cloud image storage is not configured"},503);
+      const type=(request.headers.get("Content-Type")||"").split(";")[0].trim().toLowerCase();
+      const extensions={"image/jpeg":"jpg","image/png":"png","image/webp":"webp","image/gif":"gif"};
+      if(!extensions[type])return json({error:"Please upload a JPG, PNG, WEBP or GIF image."},415);
+      const bytes=await request.arrayBuffer();
+      if(bytes.byteLength===0 || bytes.byteLength>8*1024*1024)return json({error:"Image must be smaller than 8 MB."},413);
+      const key="site/"+crypto.randomUUID()+"."+extensions[type];
+      await env.SITE_IMAGES.put(key,bytes,{httpMetadata:{contentType:type,cacheControl:"public, max-age=31536000, immutable"}});
+      return json({ok:true,url:"/media/"+key});
+    }
     if(url.pathname==="/api/site-content" && request.method==="GET") {
       const content=await env.SITE_DATA.get(DATA_KEY,"json");
       return json(content||{texts:{},images:{}});
